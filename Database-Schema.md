@@ -43,6 +43,7 @@
 | eventType   | varChar(100) | not null                              |
 | eventDate   | date         | not null                              |
 | breweryId   | integer      | FK references: Breweries.id, not null |
+| eventNotes  | string(256)  |                                       | 
 
 
 #Beers
