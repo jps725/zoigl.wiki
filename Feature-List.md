@@ -13,13 +13,14 @@
 ## 3. Drinks
   * Ability to create new beers
   * Ability to update a beer's details
-  * Ability to delete a beer from the owner's profile
+  * Ability to delete a beer from the brewer's profile
   * All will have a style tagged to them for sorting / searching
+  * Will have rating and reviews associated with each one
 
 ## 4. Profile
   * Logged in users can customize a profile
     * Able to add a profile picture
-    * Able to upload brewery / brewday pictures
+    * Able to upload brewery, brewday, and beer pictures
     * List out current available beers, upcoming beers, and past beers
     * Able to set times to come by to brew or taste
 
