@@ -62,7 +62,7 @@
   * Events belongs to Breweries
 
 
-#Reviews
+# Reviews
 | Column Name | Data Type | Details                           |
 |-------------|-----------|-----------------------------------|
 | id          | integer   | PK, not null                      |
