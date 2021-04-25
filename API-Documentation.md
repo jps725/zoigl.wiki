@@ -2,7 +2,7 @@
 
 ## Beers
   * A logged in user may create a new beer adding to the visible list of beers without a refresh/redirect.
-    * `POST /api/beers
+    * `POST /api/beers`
   * A logged in user may edit a beer in their profile
     * `PUT /api/beers/:id`
   * A logged in user may delete a beer in their profile
