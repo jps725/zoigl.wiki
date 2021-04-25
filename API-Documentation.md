@@ -1,5 +1,13 @@
 # API Routes
-
+## User Auth
+  * A logged out user that is already signed up will be able to login
+    * `POST /api/session`
+  * A logged in user will be able to logout
+    * `DELETE /api/session`
+  * A new user will be able to signup
+    * `POST /api/users`
+  * A logged in users status will persist on refresh and navigating away
+    * `GET /api/session`
 ## Beers
   * A logged in user may create a new beer adding to the visible list of beers without a refresh/redirect.
     * `POST /api/beers`
