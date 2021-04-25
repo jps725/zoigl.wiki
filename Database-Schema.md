@@ -35,6 +35,7 @@
 | name        | varchar(50)  | not null                           |
 | style       | varchar(30)  | not null                           |
 | userId      | integer      | FK references: Users.id, not null  |
+| status      | varchar(25)  | not null                           |
   
   * Beers has many Reviews
   * Beers belongs to Users
