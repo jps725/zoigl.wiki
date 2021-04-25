@@ -7,48 +7,38 @@
 | username       | varchar(50)   | unique, not null |
 | email          | varchar(50)   | unique, not null |
 | hashedPassword | string.binary | not null         |
+| breweryName    | varchar(100)  | unique           |
   
   * Users has many Images
   * Users has many Reviews
-  * Users has many Breweries
+  * Users has many Beers
+  * Users has many Events
 
 
 # Images
-| Column Name | Data Type |  Details                          |
-|-------------|-----------|-----------------------------------|
-| id          | integer   | pk, not null                      |
-| userId      | integer   | FK references: Users.id, not null |
-| beerId      | integer   | FK references: Beers.id           |
-| breweryId   | integer   | FK references: Breweries.id       |
-| imageUrl    | string    | not null                          |
+| Column Name | Data Type    |  Details                          |
+|-------------|--------------|-----------------------------------|
+| id          | integer      | pk, not null                      |
+| userId      | integer      | FK references: Users.id, not null |
+| beerId      | integer      | FK references: Beers.id           |
+| imageType   | varchar(25)  |                                   |
+| imageUrl    | string       | not null                          |
 
   * Images belongs to Users
   * Images belongs to Beers
-  * Images belongs to Breweries
-
-
-# Breweries
-| Column Name | Data Type   | Details                           |
-|-------------|-------------|-----------------------------------|
-| id          | integer     | pk, not null                      |
-| name        | varchar(50) | not null                          |
-| beerId      | integer     | FK references: Beers.id           |
-| userId      | integer     | FK references: Users.id, not null |
-
-  * Breweries has many Beers
-  * Breweries belongs to Users
-  * Breweries has many Events
 
 
 # Beers
-| Column Name | Data Type    | Details      |
-|-------------|--------------|--------------|
-| id          | integer      | PK, not null |
-| name        | varchar(50)  | not null     |
-| style       | varchar(30)  | not null     |
+| Column Name | Data Type    | Details                            |
+|-------------|--------------|------------------------------------|
+| id          | integer      | PK, not null                       |
+| name        | varchar(50)  | not null                           |
+| style       | varchar(30)  | not null                           |
+| userId      | integer      | FK references: Users.id, not null  |
   
   * Beers has many Reviews
-  * Beers belongs to Breweries 
+  * Beers belongs to Users
+   
 
 # Events
 | Column Name | Data Type    | Details                               |
@@ -56,10 +46,10 @@
 | id          | integer      | PK, not null                          |
 | eventType   | varChar(100) | not null                              |
 | eventDate   | date         | not null                              |
-| breweryId   | integer      | FK references: Breweries.id, not null |
+| userId      | integer      | FK references: Users.id, not null     |
 | eventNotes  | string(256)  |                                       | 
 
-  * Events belongs to Breweries
+  * Events belongs to Users
 
 
 # Reviews
