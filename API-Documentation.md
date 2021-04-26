@@ -15,6 +15,8 @@
     * `PUT /api/beers/:id`
   * A logged in user may delete a beer in their profile
     * `DELETE /api/beers/:id`
+  * A logged in user can see all of their beers, and others
+    * `GET /api/beers`
 
 ## Reviews
   * A logged in user may create a new review for a beer
@@ -23,6 +25,8 @@
     * `PUT /api/beers/:id/reviews/:id`
   * A logged in user may delete a review for a beer
      * `DELETE /api/beers/:id/reviews/:id`
+  * A logged in user may see a listing of reviews,
+    * `GET /api/reviews`
 
 ## Events
   * A logged in user may create a new event for their profile
@@ -31,6 +35,8 @@
     * `PUT /api/events/:id`
   * A logged in user may delete an event in their profile
     * `DELETE /api/events/:id`
+  * A logged in user may see a listing of their events,
+    * `GET /api/events`
 
 ## Images
   * A logged in user may add a new image to their profile or beer
