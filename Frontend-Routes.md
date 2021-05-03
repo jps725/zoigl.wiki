@@ -7,7 +7,7 @@
     * `GET /`
     * `POST /`
 
-## `/profile/`
+## `/profile`
 ### This is the main profile page that will display the username, brewery name, recent beers, reviews, and photos
   * The user will be able to upload pictures, and edit profile info on this page
     * `GET /profile/:id`
