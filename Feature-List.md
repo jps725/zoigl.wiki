@@ -39,4 +39,4 @@
   * Badges for brewers / tasters
   * Search of beers, styles, and breweries
   * Friend associations
-
+  * Food pairing suggestions
